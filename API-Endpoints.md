@@ -21,11 +21,11 @@ This request creates a new account; it does not require an authtoken. You will l
 
 * email - string
 * password - string
-* optionals - object (optional)
-  * dob - string, ISO 8601 date
-  * weight - float, pounds
-  * sex - string, "male" or "female"
-  * height - float, inches
+Optional
+* dob - string, ISO 8601 date, null if none specified
+* weight - float, pounds, null if none specified
+* sex - string, "male" or "female", null if none specified
+* height - float, inches, null if none specified
 
 #### Responses
 
