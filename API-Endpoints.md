@@ -10,7 +10,7 @@ Attempts login by authenticating username and password. For valid username/passw
 #### Responses
 
 * HTTP 200 - Logged in successfully
-  * authtoken - a long hexadecimal string to identify this user’s requests
+  * authtoken - string, a long hexadecimal string to identify this user’s requests
 * HTTP 401 - Incorrect email/password
 
 ### POST /trails/api/1/account/create
@@ -19,9 +19,13 @@ This request creates a new account; it does not require an authtoken. You will l
 
 #### Params
 
-* email
-* password
-* optionals: all remaining account fields are optional (TODO: which?)
+* email - string
+* password - string
+* optionals - object (optional)
+  * dob - string, ISO 8601 date
+  * weight - float, pounds
+  * sex - string, "male" or "female"
+  * height - float, inches
 
 #### Responses
 
