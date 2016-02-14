@@ -21,7 +21,9 @@ This request creates a new account; it does not require an authtoken. You will l
 
 * email - string
 * password - string
-Optional
+
+##### Nullable Params
+
 * dob - string, ISO 8601 date, null if none specified
 * weight - float, pounds, null if none specified
 * sex - string, "male" or "female", null if none specified
