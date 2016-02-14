@@ -45,8 +45,8 @@ Attempts login by authenticating username and password. For valid username/passw
 
 #### Responses
 
-* HTTP 200
-** authtoken - a long hexadecimal string to identify this user’s requests
+* HTTP 200 - Logged in successfully
+  * authtoken - a long hexadecimal string to identify this user’s requests
 * HTTP 401 - Incorrect email/password
 
 ### POST /trails/api/1/account/create
