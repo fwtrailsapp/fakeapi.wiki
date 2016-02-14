@@ -24,3 +24,7 @@ Users will have an email/password auto-fill option for the login screen (e.g. a 
 ## Date Format
 
 All absolute dates are sent in ISO 8601 format. This is a standard which has support from all of our platforms.
+
+## Nullable
+
+If a request parameter has "nullable" in the documentation, the value can be set to null based on the context of the request. The keys should still be included, but the values are free to be set to null. For example, registering doesn't require a weight or a height.
