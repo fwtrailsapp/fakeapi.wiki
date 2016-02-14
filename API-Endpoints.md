@@ -4,7 +4,8 @@ Attempts login by authenticating username and password. For valid username/passw
 
 #### Params
 
-    { "email": "my@email.com", "password": "mypassw0rd" }
+* email - string
+* password - string
 
 #### Responses
 
