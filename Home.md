@@ -29,4 +29,4 @@ All absolute dates are sent in ISO 8601 format. This is a standard which has sup
 
 If a request parameter has "nullable" in the documentation, the value can be set to null based on the context of the request. The keys should still be included, but the values are free to be set to null. And I mean actually null, not a string with the characters "null". See the [JSON spec][1] for more information on that. An example of nullable is in POST register, which doesn't require a weight or a height, among others.
 
-    [1]: http://www.json.org/
+  [1]: http://www.json.org/
