@@ -23,10 +23,11 @@ Users will have an email/password auto-fill option for the login screen (e.g. a 
 
 ## Date Format
 
-All absolute dates are sent in ISO 8601 format. This is a standard which has support from all of our platforms.
+All absolute dates are sent in [ISO 8601][1] format. This is a standard which has support from all of our platforms.
 
 ## Nullable
 
-If a request parameter has "nullable" in the documentation, the value can be set to null based on the context of the request. The keys should still be included, but the values are free to be set to null. And I mean actually null, not a string with the characters "null". See the [JSON spec][1] for more information on that. An example of nullable is in POST register, which doesn't require a weight or a height, among others.
+If a request parameter has "nullable" in the documentation, the value can be set to null based on the context of the request. The keys should still be included, but the values are free to be set to null. And I mean actually null, not a string with the characters "null". See the [JSON spec][2] for more information on that. An example of nullable is in POST register, which doesn't require a weight or a height, among others.
 
-  [1]: http://www.json.org/
+  [1]: https://en.wikipedia.org/wiki/ISO_8601
+  [2]: http://www.json.org/
